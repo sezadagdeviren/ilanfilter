@@ -810,9 +810,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-1.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihalelerden yasaklama kararları ve bu kararların kaldırılmasına ilişkin duyurulardan oluşmaktadır).",
+    "aiScanned": true,
+    "telegram_message_id": 994
   },
   {
     "id": "2090551767b65d7319ef9269248da131",
@@ -826,9 +827,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-5.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihalelerden yasaklama kararını içeren bir tebligat metnidir).",
+    "aiScanned": true,
+    "telegram_message_id": 995
   },
   {
     "id": "22200b882cd7f9883db50df344313660",
@@ -842,9 +844,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-6.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihale yasaklama kararları duyurusudur).",
+    "aiScanned": true,
+    "telegram_message_id": 996
   },
   {
     "id": "98eb7aee5447f70cda5a79e70f37b46c",
@@ -858,9 +861,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-7.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihale yasak kararları duyurusudur).",
+    "aiScanned": true,
+    "telegram_message_id": 997
   },
   {
     "id": "5b57a13298acae19dcc8bebe7146ea2c",
@@ -874,9 +878,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-9.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihaleden men, ruhsat duyurusu veya tebligat metnidir).",
+    "aiScanned": true,
+    "telegram_message_id": 998
   },
   {
     "id": "b80c7fb13ecfd3eaefb166b155ffbea9",
@@ -890,9 +895,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-10-1.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir; bir yapı denetim denetçisi hakkındaki idari işlemin yargı kararıyla iptal edilmesine ilişkin duyurudur.",
+    "aiScanned": true,
+    "telegram_message_id": 999
   },
   {
     "id": "9e1dac1215c3d4d6e47198a14f5afe45",
@@ -906,9 +912,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-11.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihaleden men, ruhsat duyurusu veya tebligat metnidir).",
+    "aiScanned": true,
+    "telegram_message_id": 1000
   },
   {
     "id": "3afde15d19acef22e1df199202f13d11",
@@ -922,9 +929,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-13.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin sadece genel müdürlük duyuru başlıklarından (sayı numaralarından) ibaret olup herhangi bir kadro, unvan, kontenjan ve nitelik kodu içermediği için personel alım ilanı niteliği taşımamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1001
   },
   {
     "id": "29a806e239bff426f84e165d81118330",
@@ -938,9 +946,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-15.pdf",
     "city": "Bolu",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu kadro için aranan nitelikler arasında Bilgisayar Mühendisliği mezuniyeti bulunmamakta; ilan ortaöğretim kurumlarının Halkla İlişkiler, Halkla İlişkiler ve Organizasyon Hizmetleri veya Kimya Teknolojisi alanlarından mezun olma şartı aramaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1002
   },
   {
     "id": "3f577d4a1c2119482b060ca739dc73b3",
@@ -954,8 +963,9 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-16.pdf",
     "city": "İstanbul",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin geçerli bir personel alım ilanı içermemektedir; metin içerisinde herhangi bir kadro, unvan, başvuru şartı veya kontenjan bilgisi bulunmamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1003
   }
 ]

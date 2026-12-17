@@ -1,5 +1,56 @@
 [
   {
+    "id": "igt_2329288",
+    "igt_id": "2329288",
+    "title": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Sözleşmeli Bilişim Personeli Alım İlanı",
+    "institution": "SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-16T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2329288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-saglik-bilgi-sistemleri-sozlesmeli-bilisim-personeli-alim-ilani",
+    "city": "Ankara",
+    "isSuitable": false,
+    "aiExplanation": "İlanda aranan tüm pozisyonlar (örneğin Kıdemli Yazılım Uzmanı) için en az 5 yıllık mesleki tecrübe şartı arandığı ve kullanıcının hiçbir iş tecrübesi olmadığı (0 tecrübe) için başvuru şartlarını sağlamamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1114
+  },
+  {
+    "id": "igt_2329129",
+    "igt_id": "2329129",
+    "title": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı",
+    "institution": "T.C. HAZİNE VE MALİYE BAKANLIĞI VERGİ DENETİM KURULU BAŞKANLIĞI",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-16T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-vergi-denetim-kurulu-baskanligi",
+    "city": "Ankara",
+    "isSuitable": true,
+    "aiExplanation": "UYGUN",
+    "aiScanned": true,
+    "telegram_message_id": 1115
+  },
+  {
+    "id": "igt_2329060",
+    "igt_id": "2329060",
+    "title": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı",
+    "institution": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-16T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
+    "city": "Ankara",
+    "isSuitable": false,
+    "aiExplanation": "İlan edilen \"Diyanet İşleri Uzman Yardımcısı\" kadrosu için başvuru şartları arasında \"En az dört yıllık dini yükseköğrenim mezunu olmak\" koşulu yer aldığından, Bilgisayar Mühendisliği mezunu olan kullanıcı bölüm uyuşmazlığı nedeniyle bu kadroya başvuramaz.",
+    "aiScanned": true,
+    "telegram_message_id": 1116
+  },
+  {
     "id": "igt_2327734",
     "igt_id": "2327734",
     "title": "TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru",
@@ -918,54 +969,6 @@
     "telegram_message_id": 1112
   },
   {
-    "id": "e2e07005428a1d46ce6070963933ce20",
-    "title": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığından:",
-    "institution": "Cumhurbaşkanlığı Diyanet İşleri",
-    "department": "Resmi Gazete İlanı",
-    "type": "Kamu Personeli Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-17T00:00:00",
-    "endDate": "2027-01-01T23:59:00",
-    "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4.htm",
-    "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-2.pdf",
-    "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
-  },
-  {
-    "id": "cff3f3885d5e774e1df7d813a79094b4",
-    "title": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığından:",
-    "institution": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu",
-    "department": "Resmi Gazete İlanı",
-    "type": "Kamu Personeli Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-17T00:00:00",
-    "endDate": "2027-01-01T23:59:00",
-    "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4.htm",
-    "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf",
-    "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
-  },
-  {
-    "id": "71cb5bd62e76a69a48ce29a027a1d897",
-    "title": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürlüğünden:",
-    "institution": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürlüğünden:",
-    "department": "Resmi Gazete İlanı",
-    "type": "Kamu Personeli Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-17T00:00:00",
-    "endDate": "2027-01-01T23:59:00",
-    "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4.htm",
-    "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-4.pdf",
-    "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
-  },
-  {
     "id": "e510eaf035d205ebcade8586cc327678",
     "title": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğünden:",
     "institution": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğünden:",
@@ -977,9 +980,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-5.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan",
+    "aiScanned": true,
+    "telegram_message_id": 1117
   },
   {
     "id": "cf7024f41526c6c1a5b7e053408ab128",
@@ -993,9 +997,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-6.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir; İstanbul Silivri'deki kum-çakıl ocaklarının \"Maden Bölgesi\" ilan edilmesine ilişkin resmi duyuru ve tebligat metnidir.",
+    "aiScanned": true,
+    "telegram_message_id": 1118
   },
   {
     "id": "935b9bd65a6f915ffcca07d0d387c259",
@@ -1010,7 +1015,7 @@
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-7.pdf",
     "city": "Tüm Türkiye",
     "isSuitable": null,
-    "aiExplanation": "",
+    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
     "aiScanned": false
   },
   {
@@ -1026,7 +1031,7 @@
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-8.pdf",
     "city": "Tüm Türkiye",
     "isSuitable": null,
-    "aiExplanation": "",
+    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
     "aiScanned": false
   },
   {
@@ -1042,7 +1047,7 @@
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-9.pdf",
     "city": "Tüm Türkiye",
     "isSuitable": null,
-    "aiExplanation": "",
+    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
     "aiScanned": false
   },
   {

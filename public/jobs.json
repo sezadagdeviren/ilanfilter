@@ -1,5 +1,56 @@
 [
   {
+    "id": "igt_2330529",
+    "igt_id": "2330529",
+    "title": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı Müfettiş Yardımcılığı Giriş Sınav İlanı",
+    "institution": "T.C. HAZİNE VE MALİYE BAKANLIĞI",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-17T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
+    "city": "Ankara",
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan Bilgisayar Mühendisliği mezunlarını kapsamamakta olup, başvuru şartları arasında yalnızca iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakültelerinden mezun olma şartı aranmaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1126
+  },
+  {
+    "id": "igt_2330446",
+    "igt_id": "2330446",
+    "title": "Adıyaman Belediye Başkanlığı Memur Alım İlanı",
+    "institution": "ADIYAMAN BELEDİYE BAŞKANLIĞI",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-17T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani",
+    "city": "Adiyaman",
+    "isSuitable": false,
+    "aiExplanation": "İlan edilen \"Mimar\" kadrosu için lisans düzeyinde mimarlık programından mezun olmak gerektiğinden ve profil",
+    "aiScanned": true,
+    "telegram_message_id": 1127
+  },
+  {
+    "id": "igt_2330442",
+    "igt_id": "2330442",
+    "title": "Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı",
+    "institution": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-17T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani",
+    "city": "Mersi̇n",
+    "isSuitable": false,
+    "aiExplanation": "İlan edilen \"İtfaiye Eri\" kadrosu için Bilgisayar Mühendisliği mezuniyeti geçerli olmayıp, yalnızca İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği veya Sivil Savunma ve İtfaiyecilik önlisans programlarından mezun olma şartı arandığından ve en az (C) sınıfı sürücü belgesi gerekliliğinden dolayı kullanıcı bu ilana başvuru şartlarını sağlamamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1128
+  },
+  {
     "id": "igt_2329288",
     "igt_id": "2329288",
     "title": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Sözleşmeli Bilişim Personeli Alım İlanı",
@@ -15,23 +66,6 @@
     "aiExplanation": "İlanda aranan tüm pozisyonlar (örneğin Kıdemli Yazılım Uzmanı) için en az 5 yıllık mesleki tecrübe şartı arandığı ve kullanıcının hiçbir iş tecrübesi olmadığı (0 tecrübe) için başvuru şartlarını sağlamamaktadır.",
     "aiScanned": true,
     "telegram_message_id": 1114
-  },
-  {
-    "id": "igt_2329129",
-    "igt_id": "2329129",
-    "title": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı",
-    "institution": "T.C. HAZİNE VE MALİYE BAKANLIĞI VERGİ DENETİM KURULU BAŞKANLIĞI",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-16T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-vergi-denetim-kurulu-baskanligi",
-    "city": "Ankara",
-    "isSuitable": true,
-    "aiExplanation": "UYGUN",
-    "aiScanned": true,
-    "telegram_message_id": 1115
   },
   {
     "id": "igt_2329060",
@@ -946,9 +980,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-1.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Hazine ve Maliye Müfettiş Yardımcılığı kadrosu için başvuru şartları arasında yer alan \"iktisat, siyasal bilgiler, işletme, iktisadi ve idarî bilimler fakültelerinden mezun olma\" koşulunu, Bilgisayar Mühendisliği mezunu olduğunuz için sağlamadığınızdan dolayı bu ilana başvuramazsınız.",
+    "aiScanned": true,
+    "telegram_message_id": 1129
   },
   {
     "id": "f027e8fc5aa65735dfc94fc0897e3cd4",
@@ -962,25 +997,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-2.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
-  },
-  {
-    "id": "1cbdae09d12d6679a051914abd257772",
-    "title": "Adıyaman Belediye Başkanlığından:",
-    "institution": "Adıyaman Belediye",
-    "department": "Resmi Gazete İlanı",
-    "type": "Kamu Personeli Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-18T00:00:00",
-    "endDate": "2027-01-02T23:59:00",
-    "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4.htm",
-    "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf",
-    "city": "Adiyaman",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan, Bilgisayar Mühendisliği lisans mezunu ve deneyimsiz bir aday için uygun değildir; çünkü ilan, bilgisayar mühendisliği alanında \"Doktor Öğretim Üyesi\" kadroları için **doktora derecesine** sahip olmayı ve uluslararası bilimsel yayınlar yürütmüş olmayı zorunlu kılmaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1130
   },
   {
     "id": "8ffcfe26a55a363363d65d51d6062b5e",
@@ -994,9 +1014,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-5.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "İlanda yer alan tüm kadrolar Profesör (Prof. Dr.) unvanı için açılmış olup, kullanıcı yeni mezun bir bilgisayar mühendisidir ve bu akademik unvan ile tecrübe şartlarını karşılamamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1131
   },
   {
     "id": "4cfdb6ddce95e7cfde75067ca21b35bc",
@@ -1011,7 +1032,7 @@
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-6.pdf",
     "city": "Tüm Türkiye",
     "isSuitable": null,
-    "aiExplanation": "",
+    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
     "aiScanned": false
   },
   {
@@ -1027,23 +1048,7 @@
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-7.pdf",
     "city": "Tüm Türkiye",
     "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
-  },
-  {
-    "id": "37563f755b8226349962ed95918c40d6",
-    "title": "Mersin Büyükşehir Belediye Başkanlığından:",
-    "institution": "Mersin Büyükşehir Belediye",
-    "department": "Resmi Gazete İlanı",
-    "type": "Kamu Personeli Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-18T00:00:00",
-    "endDate": "2027-01-02T23:59:00",
-    "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4.htm",
-    "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf",
-    "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
+    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
     "aiScanned": false
   },
   {
@@ -1059,7 +1064,7 @@
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-9.pdf",
     "city": "Tüm Türkiye",
     "isSuitable": null,
-    "aiExplanation": "",
+    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
     "aiScanned": false
   },
   {

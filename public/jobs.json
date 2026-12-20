@@ -929,8 +929,9 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-3.pdf",
     "city": "Zonguldak",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan sadece Profesör ve Doçent kadrolarına yönelik akademik personel alımı içermekte olup, yeni mezun bir bilgisayar mühendisi için uygun kadro bulunmamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1150
   }
 ]

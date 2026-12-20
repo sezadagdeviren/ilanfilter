@@ -912,9 +912,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-2.pdf",
     "city": "İstanbul",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "İlan edilen kadrolar arasında Bilgisayar Mühendisliği mezunlarına yönelik bir kontenjan bulunmamaktadır ve başvuru için aranan lisans mezunluğu şartı yalnızca belirli İİBF bölümlerini kapsamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1149
   },
   {
     "id": "c9c7b025e6f95fd6a11d1a1f99ffc8d6",

@@ -442,23 +442,6 @@
     "telegram_message_id": 1086
   },
   {
-    "id": "igt_2322615",
-    "igt_id": "2322615",
-    "title": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı Sözleşmeli Alan Uzmanı Alım İlanı",
-    "institution": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-10T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani",
-    "city": "Ankara",
-    "isSuitable": false,
-    "aiExplanation": "Bilgisayar Mühendisliği mezunusunuz ve Alan Uzmanı 4 kadrosu bölümünüzle uyumlu olsa da, bu pozisyon için gereken en az 5 yıllık mesleki tecrübe şartını sağlamıyorsunuz (0 tecrübesi olan yeni mezunsunuz).",
-    "aiScanned": true,
-    "telegram_message_id": 1060
-  },
-  {
     "id": "igt_2322540",
     "igt_id": "2322540",
     "title": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
@@ -576,23 +559,6 @@
     "aiExplanation": "İlan edilen \"Destek Personeli\" pozisyonu ortaöğretim (lise ve dengi) mezunu olma şartı aradığından ve yükseköğretim programlarından mezun olanların başvuru yapamayacağı kuralı bulunduğundan, sizin Bilgisayar Mühendisliği lisans mezunu olmanız nedeniyle şartları sağlamıyorsunuz.",
     "aiScanned": true,
     "telegram_message_id": 1054
-  },
-  {
-    "id": "igt_2319341",
-    "igt_id": "2319341",
-    "title": "Munzur Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-    "institution": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-08T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-    "city": "Tunceli̇",
-    "isSuitable": true,
-    "aiExplanation": "Bilgisayar Mühendisliği lisans mezunu olmanız ve 2026 KPSS puanına sahip bulunmanız nedeniyle **\"MÜ-1- MÜHENDİS (Bilgisayar Mühendisliği)\"** kadrosuna başvurmanız uygundur.",
-    "aiScanned": true,
-    "telegram_message_id": 1047
   },
   {
     "id": "igt_2318538",
@@ -833,23 +799,6 @@
     "telegram_message_id": 901
   },
   {
-    "id": "igt_2283208",
-    "igt_id": "2283208",
-    "title": "Ula Belediye Başkanlığı Zabıta Memuru Alım İlanı",
-    "institution": "ULA BELEDİYE BAŞKANLIĞI",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-11-06T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2283208/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ula-belediye-baskanligi-zabita-memuru-alim-ilani",
-    "city": "Muğla",
-    "isSuitable": false,
-    "aiExplanation": "İlan için gerekli olan en az (B) sınıfı sürücü belgesi şartını kullanıcı sağlamamaktadır.",
-    "aiScanned": true,
-    "telegram_message_id": 712
-  },
-  {
     "id": "igt_2283105",
     "igt_id": "2283105",
     "title": "Gündoğmuş Belediye Başkanlığı Memur Alım İlanı",
@@ -963,9 +912,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-4.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir, bir doğal sit alanı tescil ve revizyon tebligatıdır.",
+    "aiScanned": true,
+    "telegram_message_id": 1201
   },
   {
     "id": "abdafda9e89480b93f68216d60bc9bb3",
@@ -979,9 +929,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-5.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihalelerden yasaklama kararlarını içeren bir duyurudur).",
+    "aiScanned": true,
+    "telegram_message_id": 1202
   },
   {
     "id": "2300b11a0f07dfff755694b9f12a046b",
@@ -995,9 +946,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-6.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihalelerden yasaklama kararını içeren bir tebligat metnidir).",
+    "aiScanned": true,
+    "telegram_message_id": 1203
   },
   {
     "id": "ac4178b2dd6cff28ce7a6aab1e72bd21",
@@ -1011,9 +963,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-7.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihalelere katıtmaktan yasaklama kararıdır).",
+    "aiScanned": true,
+    "telegram_message_id": 1204
   },
   {
     "id": "e159a670d4ba40d4c381ed85b55b36e1",
@@ -1027,9 +980,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-8.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihaleden men, ruhsat duyurusu veya tebligat metnidir).",
+    "aiScanned": true,
+    "telegram_message_id": 1205
   },
   {
     "id": "a3e42b71e7edf3c41e438b3d6ab4e5d6",
@@ -1043,9 +997,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-9.pdf",
     "city": "Ankara",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihaleden men duyurusudur).",
+    "aiScanned": true,
+    "telegram_message_id": 1206
   },
   {
     "id": "c32415c130011efb37012bfc078748b8",
@@ -1059,8 +1014,9 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-10.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan Profesör, Doçent ve Doktor Öğretim Üyesi alımı içindir; kullanıcı ise deneyimsiz bir bilgisayar mühendisliği yeni mezunudur ve akademik unvan gerekliliklerini, bölüm şartlarını ve doçentlik/doktora ön koşullarını sağlamamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1207
   }
 ]

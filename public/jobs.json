@@ -221,40 +221,6 @@
     "telegram_message_id": 1164
   },
   {
-    "id": "igt_2332292",
-    "igt_id": "2332292",
-    "title": "TCDD İşletmesi Genel Müdürlüğü İşçi Alım İlanı",
-    "institution": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-20T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2332292/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-isci-alim-ilani",
-    "city": "Ankara",
-    "isSuitable": false,
-    "aiExplanation": "Bu ilan için istenen kadrolar sadece ilgili meslek lisesi ve meslek yüksekokulu (Elektrik, Elektronik, Makine, Mekatronik, Raylı Sistemler vb.) mezunlarını kapsadığından, kullanıcı Bilgisayar Mühendisliği lisans mezunu olduğu için bölüm şartını sağlamamaktadır.",
-    "aiScanned": true,
-    "telegram_message_id": 1165
-  },
-  {
-    "id": "igt_2332288",
-    "igt_id": "2332288",
-    "title": "Kıyı Emniyeti Genel Müdürlüğünden Daimi İşçi Alım İlanı",
-    "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-20T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2332288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kiyi-emniyeti-genel-mudurlugunden-daimi-isci-alim-ilani",
-    "city": "İstanbul",
-    "isSuitable": false,
-    "aiExplanation": "Bu ilanda yer alan Mühendis kadrosu için Denizcilik Fakültelerinin (Gemi İnşaatı ve Gemi Makineleri, Deniz Ulaştırma ve İşletme, Gemi Makinaları İşletme veya Gemi ve Deniz Teknolojisi) ilgili bölümlerinden mezun olmak şartı arandığından ve diğer kadrolar için ön lisans mezuniyeti ile denizci/şoför sertifikaları,",
-    "aiScanned": true,
-    "telegram_message_id": 1167
-  },
-  {
     "id": "igt_2332197",
     "igt_id": "2332197",
     "title": "Afyonkarahisar İli Emirdağ Belediye Başkanlığı Sözleşmeli Personel Alım İlanı",
@@ -442,23 +408,6 @@
     "telegram_message_id": 1092
   },
   {
-    "id": "igt_2324575",
-    "igt_id": "2324575",
-    "title": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı",
-    "institution": "CUMHURBAŞKANLIĞI SİBER GÜVENLİK BAŞKANLIĞI",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-13T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani",
-    "city": "Ankara",
-    "isSuitable": false,
-    "aiExplanation": "Bu ilan bir personel alımı olmasına rağmen, Bilgisayar Mühendisliği lisans mezunu ve 2026 KPSS P3 puanına sahip olan profiliniz için metinde doğrudan Bilgisayar Mühendisi kadrosu açılmadığından ve diğer mühendislik/büro personeli kadrolarının özel şartlarındaki bölüm (Elektrik, Makine, Hukuk, İktisat vb.) gereksinimlerini sağlamadığınızdan dolayı başvurabileceğiniz uygun bir pozisyon bulunmamaktadır.",
-    "aiScanned": true,
-    "telegram_message_id": 1081
-  },
-  {
     "id": "igt_2324522",
     "igt_id": "2324522",
     "title": "İpekyolu Kalkınma Ajansı Personel Alım İlanı",
@@ -527,23 +476,6 @@
     "telegram_message_id": 1086
   },
   {
-    "id": "igt_2322540",
-    "igt_id": "2322540",
-    "title": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-    "institution": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-10T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-    "city": "İstanbul",
-    "isSuitable": false,
-    "aiExplanation": "İlanda yer alan Destek Personeli (Şoför) pozisyonu için ortaöğretim mezunu olma, şoförlük alanında en az 2 yıl tecrübe ve ilgili sürücü belgesine sahip olma şartları aranırken herhangi bir lisans mezuniyeti bulunmaması gerektiği belirtildiğinden, Bilgisayar Mühendisliği lisans mezunu ve deneyimsiz olan kullanıcı bu şartları sağlamamaktadır.",
-    "aiScanned": true,
-    "telegram_message_id": 1061
-  },
-  {
     "id": "igt_2322486",
     "igt_id": "2322486",
     "title": "Hazine ve Maliye Bakanlığı Sınav Duyurusu",
@@ -559,23 +491,6 @@
     "aiExplanation": "İlan edilen \"Stajyer Muhasebat Kontrolörlüğü\" kadrosu için aranan \"iktisadi ve idarî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden mezun olmak\" şartını Bilgisayar Mühendisliği lisans mezunu olduğunuz için sağlamıyorsunuz (bölüm uyuşmazlığı).",
     "aiScanned": true,
     "telegram_message_id": 1062
-  },
-  {
-    "id": "igt_2322487",
-    "igt_id": "2322487",
-    "title": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
-    "institution": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-10T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2322487/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-canakkale-onsekiz-mart-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
-    "city": "Çanakkale",
-    "isSuitable": false,
-    "aiExplanation": "İlan yalnızca \"Psikoloji\" lisans mezunu ve \"Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli\" adayları aradığından, kullanıcı Bilgisayar Mühendisliği mezunu olduğu için bölüm ve nitelik şartlarını sağlamamaktadır.",
-    "aiScanned": true,
-    "telegram_message_id": 1063
   },
   {
     "id": "igt_2320958",
@@ -680,6 +595,23 @@
     "telegram_message_id": 1049
   },
   {
+    "id": "igt_2317794",
+    "igt_id": "2317794",
+    "title": "TCDD İşletmesi Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
+    "institution": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-07T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2317794/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-mufettis-yardimcisi-alim-ilani",
+    "city": "Ankara",
+    "isSuitable": false,
+    "aiExplanation": "İlan edilen Müfettiş Yardımcılığı kadrosu için aranan mezuniyet şartı Hukuk, Siyasal, İktisat, İşletme ve İktisadi ve İdari Bilimler Fakülteleri ile sınırlı olduğundan, Bilgisayar Mühendisliği mezunu olan kullanıcı bölüm şartını sağlamamaktadır; ayrıca ilan 2025 veya 2026 KPSS P48 puan türünü istemektedir.",
+    "aiScanned": true,
+    "telegram_message_id": 1247
+  },
+  {
     "id": "igt_2315317",
     "igt_id": "2315317",
     "title": "İlk Defa Atanmak Üzere Memur Alım İlanı",
@@ -782,23 +714,6 @@
     "telegram_message_id": 971
   },
   {
-    "id": "igt_2310991",
-    "igt_id": "2310991",
-    "title": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığından Alan Uzmanı Alım İlanı",
-    "institution": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-01T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi-turkler-ve-akraba-topluluklar-baskanligindan-alan-uzmani-alim-ilani",
-    "city": "Ankara",
-    "isSuitable": false,
-    "aiExplanation": "Bu ilan için gereken en az 2 ila 3 yıllık mesleki tecrübe şartını ve yabancı dil (YDS B düzeyinde) belgesini karşılamıyorsunuz, ayrıca ilanda Bilgisayar Mühendisliği mezuniyetine yönelik özel bir kontenjan bulunmamaktadır.",
-    "aiScanned": true,
-    "telegram_message_id": 972
-  },
-  {
     "id": "igt_2308476",
     "igt_id": "2308476",
     "title": "Gelir İdaresi Başkanlığından Devlet Gelir Uzman Yardımcısı Alım İlanı",
@@ -899,23 +814,6 @@
     "aiExplanation": "Açılan Mühendis, Mimar, Muhasebeci ve Memur kadrolarının hiçbiri Bilgisayar Mühendisliği bölümü mezuniyeti şartını taşımamaktadır.",
     "aiScanned": true,
     "telegram_message_id": 715
-  },
-  {
-    "id": "igt_2283081",
-    "igt_id": "2283081",
-    "title": "Akseki Belediye Başkanlığı Memur Alım İlanı",
-    "institution": "AKSEKİ BELEDİYE BAŞKANLIĞI",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-11-08T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2283081/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akseki-belediye-baskanligi-memur-alim-ilani",
-    "city": "Antalya",
-    "isSuitable": false,
-    "aiExplanation": "Akseki Belediye Başkanlığı'nın açtığı Mühendis kadrosu için Harita, Jeodezi ve Fotogrametri veya Geomatik Mühendisliği bölümü mezunu olma şartı bulunmaktadır.",
-    "aiScanned": true,
-    "telegram_message_id": 719
   },
   {
     "id": "igt_2274518",

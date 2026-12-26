@@ -861,9 +861,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-4.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihaleden men, ruhsat duyurusu veya tebligat metnidir).",
+    "aiScanned": true,
+    "telegram_message_id": 1249
   },
   {
     "id": "56c2f1762e4dd5e25a1f636f6f5569b1",
@@ -877,9 +878,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-7.pdf",
     "city": "Iğdir",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir, Spor Bilimleri Fakültesi Doçent kadrosu için yayımlanmış bir düzeltme ilanıdır.",
+    "aiScanned": true,
+    "telegram_message_id": 1250
   },
   {
     "id": "34c40ce60ee236a02db9d671c44282de",
@@ -893,9 +895,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-8.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihaleden men, ruhsat duyurusu veya tebligat metnidir).",
+    "aiScanned": true,
+    "telegram_message_id": 1251
   },
   {
     "id": "e6f292d0b3093cb9396e3e9ac99ce3d8",
@@ -909,9 +912,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-9.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan, Bilgisayar Mühendisliği mezunu, deneyimsiz ve KPSS puanı olan yeni mezunlar için değil; Medya ve Görsel Sanatlar, Felsefe ile Arkeoloji ve Sanat Tarihi bölümlerinde **Profesör** kadrolarına (doktora, uluslararası yayın ve akademik deneyim şartlarıyla) öğretim üyesi alımı için düzenlenmiştir.",
+    "aiScanned": true,
+    "telegram_message_id": 1252
   },
   {
     "id": "92f034055fcbc9949dc71623623e034f",
@@ -925,9 +929,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-10.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "İlan Bilgisayar Mühendisliği mezunlarına yönelik değil, Hukuk Fakültesi'ne \"Doçent\" unvanıyla ve Özel Hukuk/Medeni Hukuk alanında doktora yapmış akademik personel alımına yönelik olduğundan bölüm, unvan ve deneyim şartları uymamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1253
   },
   {
     "id": "8725471b11d387b08d66ca0ceb064719",
@@ -941,9 +946,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-11.pdf",
     "city": "Erzurum",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan \"Şehir Plancısı\" kadrosu için verilmiş olup, ilan şartlarında \"Şehir ve Bölge Planlama\" programından mezun olma, İngilizce YDS'den en az (D) düzeyinde puan alma ve en az (B) sınıfı sürücü belgesine sahip olma şartları arandığından, kullanıcının Bilgisayar Mühendisliği mezunu olması ve ilgili nitelikleri taşımaması nedeniyle başvurusu uygun değildir.",
+    "aiScanned": true,
+    "telegram_message_id": 1254
   },
   {
     "id": "900a8ccf2ccb25cb9a9bed1f4fd029e1",
@@ -957,9 +963,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-12.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "İlan edilen kadrolar İnşaat Mühendisliği ve Mimarlık lisans programı mezunlarına yönelik olduğundan ve en az (B) sınıfı sürücü belgesi şartı arandığından, Bilgisayar Mühendisliği mezunu olan kullanıcı bölüm uyuşmazlığından dolayı bu kadrolara başvuramamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1255
   },
   {
     "id": "3b2f1959fbed0e0a4252880f6b9fc796",
@@ -973,9 +980,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-13.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilanda Elektrik, Makine ve İnşaat mühendisliği kadroları açıldığı, kullanıcı ise Bilgisayar Mühendisliği mezunu olduğu için bölüm uyuşmazlığından dolayı başvuru yapamaz.",
+    "aiScanned": true,
+    "telegram_message_id": 1256
   },
   {
     "id": "3e88395153c18a2a63f34848e52411ac",
@@ -989,9 +997,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-14.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan Avrasya Üniversitesi tarafından yayımlanan \"Öğretim Üyesi\" ve \"Öğretim Elemanı\" alım ilanı olup, kadrolar için lisans mezuniyeti yeterli olmayıp akademik unvan (Doktor, Doçent, Profesör vb.) veya yüksek lisans/araştırma görevliliği gibi ileri düzey şartlar gerektirdiğinden ve kullanıcının sıfır tecrübesi ile akademik geçmişi bulunmadığından başvurabileceği uygun bir kadro yoktur.",
+    "aiScanned": true,
+    "telegram_message_id": 1257
   },
   {
     "id": "cde57caae09cb77262fbf3771b7d8b9c",
@@ -1005,8 +1014,9 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-15.pdf",
     "city": "Konya",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "İlanda açılan tüm kadrolar Profesör ve Dr. Öğretim Üyesi unvanlarına yönelik olup, ilan edilen alanlar (Mimarlık, Endüstri Mühendisliği, Harita Mühendisliği, Jeoloji Mühendisliği, Kimya Mühendisliği, Elektrik-Elektronik Mühendisliği) kullanıcının Bilgisayar Mühendisliği mezuniyetiyle uyuşmamakta ve doktora/doçentlik gibi akademik unvan şartlarını karşılamamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1258
   }
 ]

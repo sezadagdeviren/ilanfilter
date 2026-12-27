@@ -878,9 +878,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4-7.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "İlan edilen tek kadro \"Mimar\" unvanı olup, lisans düzeyinde mimarlık programından mezun olmayı gerektirdiğinden, Bilgisayar Mühendisliği mezunu olan kullanıcı bölüm uyuşmazlığı nedeniyle bu kadroya başvuramaz.",
+    "aiScanned": true,
+    "telegram_message_id": 1262
   },
   {
     "id": "1a5e797f3870f6482c8a109ecf1d2433",
@@ -894,8 +895,9 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4-8.pdf",
     "city": "Yozgat",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilandaki kadrolar \"siyaset bilimi ve kamu yönetimi, çalışma ekonomisi ve endüstri ilişkileri\" ile \"harita ve kadastro, adalet veya sivil savunma ve itfaiyecilik\" programları mezunlarına yönelik olduğundan ve kullanıcı Bilgisayar Mühendisliği mezunu olduğu için bölüm uyuşmazlığından başvuramaz.",
+    "aiScanned": true,
+    "telegram_message_id": 1263
   }
 ]

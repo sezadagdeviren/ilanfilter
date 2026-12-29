@@ -595,40 +595,6 @@
     "telegram_message_id": 1090
   },
   {
-    "id": "igt_2326086",
-    "igt_id": "2326086",
-    "title": "Adalet Bakanlığı Sözleşmeli Bilişim Personeli Alım İlanı",
-    "institution": "ADALET BAKANLIĞI",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-14T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2326086/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-bilisim-personeli-alim-ilani",
-    "city": "Ankara",
-    "isSuitable": false,
-    "aiExplanation": "İlan edilen tüm pozisyonlar (örneğin Kıdemli DevOps Mühendisi) için en az 3 ila 5 yıl mesleki tecrübe şartı arandığı ve kullanıcının hiçbir iş tecrübesi bulunmadığı için başvuru şartlarını sağlamamaktadır.",
-    "aiScanned": true,
-    "telegram_message_id": 1091
-  },
-  {
-    "id": "igt_2326068",
-    "igt_id": "2326068",
-    "title": "Mardin Artuklu Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-    "institution": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-14T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2326068/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mardin-artuklu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-    "city": "Mardi̇n",
-    "isSuitable": false,
-    "aiExplanation": "İlanda yer alan Destek Personeli (Tespihçi) ve Telkari Ustası kadroları için sırasıyla tespihçilik ustalık belgesi ile en az 3 yıl tecrübe, altın-gümüş işlemeciliği konusunda ise en az 5 yıl tecrübe şartı arandığından ve hiçbir iş tecrübeniz bulunmadığından bu pozisyonlara başvuramazsınız.",
-    "aiScanned": true,
-    "telegram_message_id": 1092
-  },
-  {
     "id": "igt_2324522",
     "igt_id": "2324522",
     "title": "İpekyolu Kalkınma Ajansı Personel Alım İlanı",
@@ -644,23 +610,6 @@
     "aiExplanation": "Kullanıcı profili, ilanda belirtilen uzman personel alımı için gerekli olan 2025 ve 2026 yıllarında yapılan KPSS puanlarından 2026 KPSS puanına sahip olması ve son başvuru tarihi itibarıyla geçerliliği bulunan yabancı dil (YDS/E-YDS) belgesine sahip olması gerekliliğini karşılamamaktadır. Destek Personeli (Büro Görevlisi) için belirtilen özel şartlar metinde detaylı olarak verilmemiştir ancak genel olarak kamu personel alımlarında belirli bir KPSS puan türü ve puanı aranması beklenir.",
     "aiScanned": true,
     "telegram_message_id": 1082
-  },
-  {
-    "id": "igt_2324500",
-    "igt_id": "2324500",
-    "title": "Gazi Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
-    "institution": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-13T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2324500/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gazi-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
-    "city": "Ankara",
-    "isSuitable": false,
-    "aiExplanation": "İlanda bilgisayar mühendisliği mezunlarına yönelik bir kadro bulunmamakta, mevcut kadrolar ise ortaöğretim (lise) mezunu erkek adaylar için ayrılmış hastane temizlik ve genel temizlik hizmetleri (Destek Personeli) pozisyonlarından oluşmaktadır.",
-    "aiScanned": true,
-    "telegram_message_id": 1084
   },
   {
     "id": "igt_2320958",
@@ -967,6 +916,23 @@
     "aiExplanation": "İlanda her ne kadar herhangi bir lisans mezunu şartı yer alsa da, başvuru özel şartları arasında en az (B) sınıfı sürücü belgesine sahip olma zorunluluğu bulunmaktadır ve profilinizde bu ehliyetin olduğuna dair bir bilgi yoktur.",
     "aiScanned": true,
     "telegram_message_id": 617
+  },
+  {
+    "id": "c97fadaa55468184b63e8f53edff9d79",
+    "title": "Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğünden:",
+    "institution": "Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğünden:",
+    "department": "Resmi Gazete İlanı",
+    "type": "Kamu Personeli Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-29T00:00:00",
+    "endDate": "2027-01-13T23:59:00",
+    "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
+    "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-2.pdf",
+    "city": "Tüm Türkiye",
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan, mevcut birinci, ikinci ve üçüncü sınıf noterlerin boşalan noterliklere atanmasını veya noterlik belgesi sahiplerinin başvurusunu kapsamakta olup; yeni mezun, tecrübesiz ve hukuk fakültesi mezunu olmayan bilgisayar mühendisliği adaylarına yönelik bir kadro içermemektedir.",
+    "aiScanned": true,
+    "telegram_message_id": 1301
   },
   {
     "id": "6436c45921438fc902da4b1b2812d01d",

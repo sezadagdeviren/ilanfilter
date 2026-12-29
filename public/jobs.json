@@ -1,5 +1,73 @@
 [
   {
+    "id": "igt_2342097",
+    "igt_id": "2342097",
+    "title": "Yozgat İli Çandır Belediye Başkanlığından Sözleşmeli Personel Alım İlanı",
+    "institution": "ÇANDIR BELEDİYE BAŞKANLIĞI",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-28T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2342097/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yozgat-ili-candir-belediye-baskanligindan-sozlesmeli-personel-alim-ilani",
+    "city": "Yozgat",
+    "isSuitable": false,
+    "aiExplanation": "İlan edilen mühendislik kadrosu için Bilgisayar Mühendisliği bölümü kabul edilmemekte (harita, jeodezi, geomatik veya inşaat mühendisliği aranmaktadır) ve adayda (B) sınıfı sürücü belgesi ile ilgili bölümlerin mezuniyeti şartı aranmaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1282
+  },
+  {
+    "id": "igt_2342071",
+    "igt_id": "2342071",
+    "title": "Milli Saraylar İdaresi Başkanlığı Uzman Yardımcısı Alım İlanı",
+    "institution": "CUMHURBAŞKANLIĞI MİLLİ SARAYLAR İDARESİ BAŞKANLIĞI",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-28T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2342071/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-milli-saraylar-idaresi-baskanligi-uzman-yardimcisi-alim-ilani",
+    "city": "Ankara",
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan için gerekli olan lisans bölümleri arasında Bilgisayar Mühendisliği bulunmadığı ve istenen puan türleri ile kadro grupları (İdari ve Mali İşler, Müzecilik, Restorasyon) kullanıcının mezuniyet alanıyla uyuşmadığı için aday başvuru şartlarını sağlamamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1283
+  },
+  {
+    "id": "igt_2342035",
+    "igt_id": "2342035",
+    "title": "Hazine ve Maliye Bakanlığı 74 Uzman Yardımcısı Alacak",
+    "institution": "T.C. HAZİNE VE MALİYE BAKANLIĞI",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-28T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2342035/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak",
+    "city": "Ankara",
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan Bilgisayar Mühendisliği mezunlarını kapsamamaktadır; sadece Siyasal Bilgiler, İktisat, İşletme, İİBF, Hukuk, Endüstri Mühendisliği ve İstatistik bölümlerinden mezun adaylar başvurabilmektedir.",
+    "aiScanned": true,
+    "telegram_message_id": 1284
+  },
+  {
+    "id": "igt_2342034",
+    "igt_id": "2342034",
+    "title": "Recep Tayyip Erdoğan Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+    "institution": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-28T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2342034/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-recep-tayyip-erdogan-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
+    "city": "Ri̇ze",
+    "isSuitable": false,
+    "aiExplanation": "İlanda belirtilen kadro için aranan özel şartlarda İşletme, İktisat, Maliye, Kamu Yönetimi gibi İİBF lisans programlarından mezun olma şartı arandığından ve Bilgisayar Mühendisliği mezunu olan kullanıcı bu bölüm şartını sağlamadığından başvuru yapamaz.",
+    "aiScanned": true,
+    "telegram_message_id": 1285
+  },
+  {
     "id": "igt_2340662",
     "igt_id": "2340662",
     "title": "Tekirdağ Büyükşehir Belediye Başkanlığı Memur Alım İlanı",
@@ -459,23 +527,6 @@
     "telegram_message_id": 1172
   },
   {
-    "id": "igt_2330529",
-    "igt_id": "2330529",
-    "title": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı Müfettiş Yardımcılığı Giriş Sınav İlanı",
-    "institution": "T.C. HAZİNE VE MALİYE BAKANLIĞI",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-17T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
-    "city": "Ankara",
-    "isSuitable": false,
-    "aiExplanation": "Bu ilan Bilgisayar Mühendisliği mezunlarını kapsamamakta olup, başvuru şartları arasında yalnızca iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakültelerinden mezun olma şartı aranmaktadır.",
-    "aiScanned": true,
-    "telegram_message_id": 1126
-  },
-  {
     "id": "igt_2330446",
     "igt_id": "2330446",
     "title": "Adıyaman Belediye Başkanlığı Memur Alım İlanı",
@@ -918,22 +969,6 @@
     "telegram_message_id": 617
   },
   {
-    "id": "5c15baa5b60a5f9d3cdda563d743de01",
-    "title": "Cumhurbaşkanlığı Milli Saraylar İdaresi Başkanlığından:",
-    "institution": "Cumhurbaşkanlığı Milli Saraylar İdaresi",
-    "department": "Resmi Gazete İlanı",
-    "type": "Kamu Personeli Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-29T00:00:00",
-    "endDate": "2027-01-13T23:59:00",
-    "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
-    "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-1.pdf",
-    "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
-  },
-  {
     "id": "6436c45921438fc902da4b1b2812d01d",
     "title": "Hazine ve Maliye Bakanlığından:",
     "institution": "Hazine ve Maliye Bakanlığından:",
@@ -945,9 +980,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-3.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "İlan edilen tüm kadrolar (Genel, Hukuk, İktisat, Endüstri Mühendisliği/İstatistik) için Bilgisayar Mühendisliği mezuniyet şartı bulunmadığından bölüm uyuşmazlığı nedeniyle başvuru yapılamamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1286
   },
   {
     "id": "efef5fbe909022d6033c9c182c52ee64",
@@ -961,9 +997,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-6.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "İlan detayına/PDF'e ulaşılamadı (Bağlantı hatası, tekrar denenecek).",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir; Sağlık Bilimleri Üniversitesi tarafından yayımlanan bir \"öğretim üyesi kadrosu iptal\" ilanıdır ve aranan şartlar arasında \"Göz Hastalıkları uzmanı olmak\" yer almaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1287
   },
   {
     "id": "bf4e22ab5ae27ff10d98e27943a239f1",
@@ -977,9 +1014,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-7.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir; özel şirketlerin kamu ihalelerine katılmaktan yasaklanma kararının kaldırılmasına ve yürütmesinin durdurulmasına ilişkin bir Resmî Gazete ilanıdır.",
+    "aiScanned": true,
+    "telegram_message_id": 1288
   },
   {
     "id": "5acef3af65386e3e7361782831319ef5",
@@ -993,9 +1031,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-8.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (ihaleden men, ruhsat duyurusu veya tebligat metnidir).",
+    "aiScanned": true,
+    "telegram_message_id": 1289
   },
   {
     "id": "ab025985da3543053dcff71619bb4b63",
@@ -1009,9 +1048,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-10.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan Profesör, Doçent ve Doktor Öğretim Üyesi alımı için olup, açık bulunan tüm kadrolar doktora derecesi, akademik yayınlar ve en az üç sene doktora sonrası araştırma gibi akademik",
+    "aiScanned": true,
+    "telegram_message_id": 1290
   },
   {
     "id": "2ccea6ef3d6cd294a4ea60c05e70e85f",
@@ -1025,25 +1065,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-11.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
-  },
-  {
-    "id": "73c09249acbd191a7a82ff9a8b939581",
-    "title": "Recep Tayyip Erdoğan Üniversitesi Rektörlüğünden:",
-    "institution": "Recep Tayyip Erdoğan Üniversitesi",
-    "department": "Resmi Gazete İlanı",
-    "type": "Kamu Personeli Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-29T00:00:00",
-    "endDate": "2027-01-13T23:59:00",
-    "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
-    "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-12.pdf",
-    "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "İlan metninde herhangi bir kadro unvanı, şart veya kadro detayı yer almamakta olup, sadece rektörlüğün Örgün/Öğretim Üyesi ve Öğretim Elemanı alımı yapacağına dair başlık bilgisi bulunmaktadır; ayrıca akademik kadro alımları (Öğretim Üyesi/Elemanı) genellikle lisans mezunu ve KPSS ile atanan düz memur/mühendis kadrolarından farklı olarak ALES, yabancı dil ve tezli yüksek lisans/doktora şartları gerektirdiğinden profilinize uygun değildir.",
+    "aiScanned": true,
+    "telegram_message_id": 1291
   },
   {
     "id": "3a6fc441b368c99e2b225100a5e78c41",
@@ -1057,25 +1082,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-13.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
-  },
-  {
-    "id": "175bcfea882a6ec3fdd6ad98fa6dc4f0",
-    "title": "Yozgat İli Çandır Belediye Başkanlığından:",
-    "institution": "Yozgat İli Çandır Belediye",
-    "department": "Resmi Gazete İlanı",
-    "type": "Kamu Personeli Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-29T00:00:00",
-    "endDate": "2027-01-13T23:59:00",
-    "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
-    "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-14.pdf",
-    "city": "Yozgat",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan, Bilgisayar Mühendisliği mezunları için \"tezli yüksek lisans yapıyor olmak\" şartı aradığı ve kullanıcının tecrübesiz ile yüksek lisanqs eğitiminin bulunmaması nedeniyle şartları sağlamamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1292
   },
   {
     "id": "bfe6603d6753515f0a235f72a36d9d03",
@@ -1089,9 +1099,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-15.pdf",
     "city": "Zonguldak",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin eksik veya boş bir ilan metni içerdiği için herhangi bir kadro ve başvuru şartı yer almamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1293
   },
   {
     "id": "dfa603f54fd4b9bafa812ce50551836c",
@@ -1105,9 +1116,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-17.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan, Bilgisayar Mühendisliği mezunu, deneyimsiz ve KPSS puanı olan yeni mezunlar için değil; Diş Hekimliği, Eğitim, Fen ve İletişim fakültelerine en az lisansüstü derece (Doktora/Doçentlik) ve akademik yayın şartı arayan **Öğretim Üyesi (",
+    "aiScanned": true,
+    "telegram_message_id": 1294
   },
   {
     "id": "d17a420e9b7f3623da2a4bb47fbf044e",
@@ -1121,9 +1133,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-18.pdf",
     "city": "Aksaray",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan sadece Doktor Öğretim Üyesi, Doçent ve Profesör gibi akademik kadrolara yönelik personel alımı içermekte olup, yeni mezun ve deneyimsiz bir bilgisayar mühendisi için uygun kadro bulunmamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1295
   },
   {
     "id": "7ba4aba20e7c6c2872e649d59250c292",
@@ -1137,9 +1150,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-19.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir; ilan detay metninde herhangi bir kadro, unvan veya alım şartı yer almamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1296
   },
   {
     "id": "fd73ee7ace2017682da2402873e9b967",
@@ -1153,9 +1167,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-20.pdf",
     "city": "Tüm Türkiye",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin Ege Üniversitesi'nin akademik kadrolar için \"Öğretim Üyesi\" ve \"Öğretim Elemanı\" (Araştırma Görevlisi/Öğretim Görevlisi) alım ilanıdır; yeni mezun bir Bilgisayar Mühendisi için doğrudan memur/Bilişim Personeli kadrosu barındırmamakta olup, akademik unvan ve lisansüstü eğitim (yüksek lisans/doktora) şartları gerektirdiği için profilinize uygun değildir.",
+    "aiScanned": true,
+    "telegram_message_id": 1297
   },
   {
     "id": "ed2042764397801b202ec4f09fe708fb",
@@ -1169,9 +1184,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-21.pdf",
     "city": "İstanbul",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "İlan edilen kadrolar Bilgisayar Mühendisliği mezunlarına değil, Edebiyat Fakültesi'nin \"Afrika Dilleri ve Kültürleri\" ile \"Slav Dilleri ve Edebiyatları\" bölümlerine yönelik olduğu için bölüm uyuşmazlığı nedeniyle başvuramazsınız.",
+    "aiScanned": true,
+    "telegram_message_id": 1298
   },
   {
     "id": "848444ebd7c59456994f63edba0a1bd4",
@@ -1185,9 +1201,10 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-22.pdf",
     "city": "Muş",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin Muş Alparslan Üniversitesi'nin Öğretim Üyesi, Öğretim Görevlisi ve Araştırma Görevlisi alım ilanlarını içermekte olup, metin içerisinde Bilgisayar Mühendisliği mezunlarına yönelik herhangi bir kadro detayına ve başvuru şartlarına yer verilmemiştir.",
+    "aiScanned": true,
+    "telegram_message_id": 1299
   },
   {
     "id": "e624f067c963a7f54cc982a810414962",
@@ -1201,8 +1218,9 @@
     "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4.htm",
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-23.pdf",
     "city": "Karaman",
-    "isSuitable": null,
-    "aiExplanation": "",
-    "aiScanned": false
+    "isSuitable": false,
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir; Resmi Gazete'nin sayfa/düzen numaralarını, tarihlerini ve rastgele kelimeleri içeren teknik/mizanpaj metnidir, herhangi bir kadro veya unvan içermemektedir.",
+    "aiScanned": true,
+    "telegram_message_id": 1300
   }
 ]

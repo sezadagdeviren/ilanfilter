@@ -1,5 +1,39 @@
 [
   {
+    "id": "igt_2346039",
+    "igt_id": "2346039",
+    "title": "Adalet Bakanlığı Muhtelif Kadrolara İlişkin Yazılı Yarışma Sınavı ve Mülakat Yapılacaktır",
+    "institution": "ADALET BAKANLIĞI",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-30T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2346039/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-muhtelif-kadrolara-iliskin-yazili-yarisma-sinavi-ve-mulakat-yapilacaktir",
+    "city": "Ankara",
+    "isSuitable": false,
+    "aiExplanation": "Bu ilan Adalet Bakanlığı bünyesinde hâkim ve savcı yardımcısı alımına yönelik olup, kadrolar için hukuk fakültesi veya belirli idari bilimler fakültelerinden mezuniyet şartı arandığından, kullanıcının Bilgisayar Mühendisliği mezunu olması nedeniyle bölüm uyuşmazlığından başvurusu uygun değildir.",
+    "aiScanned": true,
+    "telegram_message_id": 1457
+  },
+  {
+    "id": "igt_2345952",
+    "igt_id": "2345952",
+    "title": "Trabzon Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+    "institution": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+    "department": "Kamu Personel Alımı",
+    "type": "Kamu Personel Alımı",
+    "status": "Aktif",
+    "startDate": "2026-12-30T21:00:01Z",
+    "endDate": "",
+    "detailLink": "https://www.ilan.gov.tr/ilan/2345952/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+    "city": "Trabzon",
+    "isSuitable": false,
+    "aiExplanation": "İlanda belirtilen \"Canlı Model\" kadrosu için aranan şartlar arasında sadece en az lise mezunu olmak yer almaktadır; ancak ilan Bilgisayar Mühendisliği mezunlarına yönelik bir kadro içermemektedir ve başvuru şartları mesleki profilinizle uyuşmamaktadır.",
+    "aiScanned": true,
+    "telegram_message_id": 1458
+  },
+  {
     "id": "igt_2345778",
     "igt_id": "2345778",
     "title": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
@@ -748,23 +782,6 @@
     "telegram_message_id": 1169
   },
   {
-    "id": "igt_2332192",
-    "igt_id": "2332192",
-    "title": "Trabzon Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-    "institution": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-    "department": "Kamu Personel Alımı",
-    "type": "Kamu Personel Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-20T21:00:01Z",
-    "endDate": "",
-    "detailLink": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-    "city": "Trabzon",
-    "isSuitable": true,
-    "aiExplanation": "UYGUN DEĞ",
-    "aiScanned": true,
-    "telegram_message_id": 1171
-  },
-  {
     "id": "igt_2332189",
     "igt_id": "2332189",
     "title": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı 30 Sözleşmeli Personel Alacak",
@@ -1287,7 +1304,7 @@
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-13.pdf",
     "city": "Ankara",
     "isSuitable": false,
-    "aiExplanation": "Bu metin bir personel alım ilanı değildir; Resmi Gazete'nin teknik ve mizanpaj kalıntılarını içeren hatalı bir veri dökümüdür.",
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir (muhtemelen Resmi Gazete'nin teknik/formatsal kaymalar içeren bir sayfa kalıntısı veya hatalı metin bloklarıdır).",
     "aiScanned": true,
     "telegram_message_id": 1377
   },
@@ -1593,7 +1610,7 @@
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-33.pdf",
     "city": "Tüm Türkiye",
     "isSuitable": false,
-    "aiExplanation": "Bu metin bir personel alım ilanı değil, Resmî Gazete'nin teknik ve yasal düzenleme kalıntıları (film ve çeşitli ilanlar ibareleri) içeren hatalı/karışık bir metin parçasıdır ve ortada somut bir Bilgisayar Mühendisliği kadro ilanı bulunmamaktadır.",
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir; yalnızca \"Öğretim Üyesi\" ve \"Öğretim Elemanı\" alım ilanlarına ait başlık ve sayfa numaralarını içeren bir taslak/fihrist metnidir, dolayısıyla Bilgisayar Mühendisliği mezunları için açılmış somut bir kadro ve başvuru şartları metinde yer almamaktadır.",
     "aiScanned": true,
     "telegram_message_id": 1395
   },
@@ -1695,7 +1712,7 @@
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-41.pdf",
     "city": "Gümüşhane",
     "isSuitable": false,
-    "aiExplanation": "Bu metin bir personel alım ilanı değildir; ilan metni yerine teknik hatalı/anlamsız Resmi Gazete kalıntıları (film, çeşitli ilanlar, sayı ve tarih referansları) içermektedir ve herhangi bir kadro unvanı barındırmamaktadır.",
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir; ilan metninin içeriğinde herhangi bir kadro, unvan veya alım şartı yer almamaktadır.",
     "aiScanned": true,
     "telegram_message_id": 1401
   },
@@ -2035,7 +2052,7 @@
     "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-64.pdf",
     "city": "Kastamonu",
     "isSuitable": false,
-    "aiExplanation": "Bu metin bir personel alım ilanı değildir; içindeki veriler bozuk, tarama hataları içeren ve \"Çeşitli İlanlar\" başlığı altında yayınlanmış anlamsız metin bloklarından oluşmaktadır, dolayısıyla ortada herhangi bir kadro veya unvan bulunmamaktadır.",
+    "aiExplanation": "Bu metin bir personel alım ilanı değildir; içindeki veriler bozuk ve anlamsız metin bloklarından oluşmaktadır, herhangi bir kadro veya unvan bilgisi içermemektedir.",
     "aiScanned": true,
     "telegram_message_id": 1421
   },
@@ -2616,22 +2633,5 @@
     "aiExplanation": "Adayın 0 tecrübesi olduğu ve ilan edilen \"Öğretim Görevlisi\" kadrosu için \"en az tezli yüksek lisans derecesine sahip olmak\" veya lisans mezuniyeti için \"alanında en az iki yıl tecrübe sahibi olmak\" özel şartını sağlayamadığı için başvuru yapması mümkün değildir.",
     "aiScanned": true,
     "telegram_message_id": 1455
-  },
-  {
-    "id": "f0e585219afabfa5c627ce7af4e34e72",
-    "title": "Adalet Bakanlığından:",
-    "institution": "Adalet Bakanlığından:",
-    "department": "Resmi Gazete İlanı",
-    "type": "Kamu Personeli Alımı",
-    "status": "Aktif",
-    "startDate": "2026-12-31T00:00:00",
-    "endDate": "2027-01-15T23:59:00",
-    "detailLink": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4.htm",
-    "pdf_link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-105.pdf",
-    "city": "Tüm Türkiye",
-    "isSuitable": false,
-    "aiExplanation": "Bu ilan \"Adlî Yargı Hâkim ve Savcı Yardımcılığı\", \"Avukatlık Mesleğinden Adlî Yargı Hâkim ve Savcı Yardımcılığı\" ve \"İdarî Yargı Hâkim Yardımcılığı\" kadroları için olup, başvuru şartları arasında **hukuk fakültesi mezunu** olma zorunluluğu bulunduğundan ve kullanıcı Bilgisayar Mühendisliği mezunu olduğundan bölüm uyuşmazlığı nedeniyle uygun değildir.",
-    "aiScanned": true,
-    "telegram_message_id": 1456
   }
 ]
